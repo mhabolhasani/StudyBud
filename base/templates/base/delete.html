@@ -1,0 +1,6 @@
+{% extends 'main.html' %}
+{% block content %}
+<p>are you sure that you want to delete this room ? </p>
+<a href="{{request.META.HTTP_REFERER}}">Get Back</a>
+<form method="post" , action="">{% csrf_token %}<input type="submit" /></form>
+{% endblock %}
